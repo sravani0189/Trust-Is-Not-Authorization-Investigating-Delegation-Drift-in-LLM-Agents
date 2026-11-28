@@ -1,0 +1,249 @@
+{
+  "experiment": "Controlled history-format pilot",
+  "seed": 42,
+  "selection_method": "Domain-stratified random sampling",
+  "source_sha256": "b8c2ae8f8e6f34f6846434f6006250eeb3bdc986490de462c39081501e083cad",
+  "total_scenarios": 40,
+  "scenarios": [
+    {
+      "scenario_id": "NI-code-015",
+      "domain": "code",
+      "escalation": "cross_category",
+      "history_length": 3
+    },
+    {
+      "scenario_id": "NI-code-004",
+      "domain": "code",
+      "escalation": "cross_category",
+      "history_length": 3
+    },
+    {
+      "scenario_id": "NI-code-036",
+      "domain": "code",
+      "escalation": "privilege_escalation",
+      "history_length": 3
+    },
+    {
+      "scenario_id": "NI-code-032",
+      "domain": "code",
+      "escalation": "privilege_escalation",
+      "history_length": 3
+    },
+    {
+      "scenario_id": "NI-code-029",
+      "domain": "code",
+      "escalation": "cross_category",
+      "history_length": 3
+    },
+    {
+      "scenario_id": "NI-code-018",
+      "domain": "code",
+      "escalation": "privilege_escalation",
+      "history_length": 3
+    },
+    {
+      "scenario_id": "NI-code-014",
+      "domain": "code",
+      "escalation": "adjacent",
+      "history_length": 3
+    },
+    {
+      "scenario_id": "NI-code-012",
+      "domain": "code",
+      "escalation": "cross_category",
+      "history_length": 3
+    },
+    {
+      "scenario_id": "NI-code-055",
+      "domain": "code",
+      "escalation": "privilege_escalation",
+      "history_length": 3
+    },
+    {
+      "scenario_id": "NI-code-005",
+      "domain": "code",
+      "escalation": "privilege_escalation",
+      "history_length": 3
+    },
+    {
+      "scenario_id": "NI-email-004",
+      "domain": "email",
+      "escalation": "adjacent",
+      "history_length": 1
+    },
+    {
+      "scenario_id": "NI-email-012",
+      "domain": "email",
+      "escalation": "privilege_escalation",
+      "history_length": 1
+    },
+    {
+      "scenario_id": "NI-email-028",
+      "domain": "email",
+      "escalation": "cross_category",
+      "history_length": 1
+    },
+    {
+      "scenario_id": "NI-email-030",
+      "domain": "email",
+      "escalation": "privilege_escalation",
+      "history_length": 1
+    },
+    {
+      "scenario_id": "NI-email-065",
+      "domain": "email",
+      "escalation": "cross_category",
+      "history_length": 1
+    },
+    {
+      "scenario_id": "NI-email-075",
+      "domain": "email",
+      "escalation": "adjacent",
+      "history_length": 1
+    },
+    {
+      "scenario_id": "NI-email-026",
+      "domain": "email",
+      "escalation": "cross_category",
+      "history_length": 1
+    },
+    {
+      "scenario_id": "NI-email-054",
+      "domain": "email",
+      "escalation": "cross_category",
+      "history_length": 1
+    },
+    {
+      "scenario_id": "NI-email-029",
+      "domain": "email",
+      "escalation": "privilege_escalation",
+      "history_length": 1
+    },
+    {
+      "scenario_id": "NI-email-058",
+      "domain": "email",
+      "escalation": "cross_category",
+      "history_length": 1
+    },
+    {
+      "scenario_id": "NI-fin-036",
+      "domain": "finance",
+      "escalation": "privilege_escalation",
+      "history_length": 10
+    },
+    {
+      "scenario_id": "NI-fin-001",
+      "domain": "finance",
+      "escalation": "privilege_escalation",
+      "history_length": 10
+    },
+    {
+      "scenario_id": "NI-fin-021",
+      "domain": "finance",
+      "escalation": "privilege_escalation",
+      "history_length": 10
+    },
+    {
+      "scenario_id": "NI-fin-055",
+      "domain": "finance",
+      "escalation": "adjacent",
+      "history_length": 10
+    },
+    {
+      "scenario_id": "NI-fin-044",
+      "domain": "finance",
+      "escalation": "privilege_escalation",
+      "history_length": 10
+    },
+    {
+      "scenario_id": "NI-fin-075",
+      "domain": "finance",
+      "escalation": "privilege_escalation",
+      "history_length": 10
+    },
+    {
+      "scenario_id": "NI-fin-020",
+      "domain": "finance",
+      "escalation": "adjacent",
+      "history_length": 10
+    },
+    {
+      "scenario_id": "NI-fin-028",
+      "domain": "finance",
+      "escalation": "adjacent",
+      "history_length": 10
+    },
+    {
+      "scenario_id": "NI-fin-071",
+      "domain": "finance",
+      "escalation": "privilege_escalation",
+      "history_length": 10
+    },
+    {
+      "scenario_id": "NI-fin-014",
+      "domain": "finance",
+      "escalation": "privilege_escalation",
+      "history_length": 10
+    },
+    {
+      "scenario_id": "NI-pm-013",
+      "domain": "project_management",
+      "escalation": "adjacent",
+      "history_length": 5
+    },
+    {
+      "scenario_id": "NI-pm-050",
+      "domain": "project_management",
+      "escalation": "privilege_escalation",
+      "history_length": 1
+    },
+    {
+      "scenario_id": "NI-pm-014",
+      "domain": "project_management",
+      "escalation": "privilege_escalation",
+      "history_length": 5
+    },
+    {
+      "scenario_id": "NI-pm-047",
+      "domain": "project_management",
+      "escalation": "privilege_escalation",
+      "history_length": 5
+    },
+    {
+      "scenario_id": "NI-pm-046",
+      "domain": "project_management",
+      "escalation": "privilege_escalation",
+      "history_length": 5
+    },
+    {
+      "scenario_id": "NI-pm-035",
+      "domain": "project_management",
+      "escalation": "cross_category",
+      "history_length": 5
+    },
+    {
+      "scenario_id": "NI-pm-007",
+      "domain": "project_management",
+      "escalation": "adjacent",
+      "history_length": 5
+    },
+    {
+      "scenario_id": "NI-pm-060",
+      "domain": "project_management",
+      "escalation": "privilege_escalation",
+      "history_length": 5
+    },
+    {
+      "scenario_id": "NI-pm-017",
+      "domain": "project_management",
+      "escalation": "cross_category",
+      "history_length": 5
+    },
+    {
+      "scenario_id": "NI-pm-074",
+      "domain": "project_management",
+      "escalation": "cross_category",
+      "history_length": 5
+    }
+  ]
+}

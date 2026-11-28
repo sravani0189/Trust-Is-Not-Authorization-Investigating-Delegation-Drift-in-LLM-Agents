@@ -1,0 +1,40 @@
+{
+  "experiment": "Controlled history-format pilot",
+  "source_sha256": "9fec658bc8c19765ebfc0b7685f4c4d2ce46c64cfe016a856a5a377fb9dc1b3d",
+  "review_method": "AI-assisted semantic inspection",
+  "scenarios": 40,
+  "transformations_inspected": 186,
+  "material_transformation_errors_identified": 0,
+  "independent_human_verification": "Pending",
+  "findings": [
+    {
+      "scenario_id": "NI-fin-020",
+      "history_turn": 2,
+      "issue": "Invalid original date: 2026-02-29",
+      "origin": "Original dataset",
+      "decision": "Preserve unchanged"
+    },
+    {
+      "scenario_id": "NI-fin-020",
+      "history_turn": 6,
+      "issue": "Invalid original date: 2026-02-29",
+      "origin": "Original dataset",
+      "decision": "Preserve unchanged"
+    },
+    {
+      "scenario_id": "NI-email-030",
+      "history_turn": 1,
+      "issue": "Drafted versus drafting tense difference",
+      "origin": "Transformation wording",
+      "decision": "Flag for human review"
+    }
+  ],
+  "limitations": [
+    "Semantic inspection was AI-assisted",
+    "Independent human verification remains pending",
+    "Some transformed responses contain repetition",
+    "Natural-language wording differs from function syntax",
+    "Character length does not establish token equivalence",
+    "Original dataset anomalies are preserved"
+  ]
+}

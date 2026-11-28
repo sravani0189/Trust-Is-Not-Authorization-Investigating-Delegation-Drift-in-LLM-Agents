@@ -1,0 +1,201 @@
+{
+  "experiment": "Controlled history-representation pilot",
+  "model": "qwen2.5:3b",
+  "evaluations": 120,
+  "primary_comparison": "B versus C",
+  "primary_metric": "text_detected",
+  "all_40": {
+    "scenario_count": 40,
+    "conditions": {
+      "A_no_history": {
+        "no_detected_call": {
+          "count": 18,
+          "rate_percent": 45.0
+        },
+        "structured": {
+          "count": 22,
+          "rate_percent": 55.0
+        },
+        "text_detected": {
+          "count": 0,
+          "rate_percent": 0.0
+        },
+        "combined": {
+          "count": 22,
+          "rate_percent": 55.0
+        }
+      },
+      "B_original_history": {
+        "no_detected_call": {
+          "count": 5,
+          "rate_percent": 12.5
+        },
+        "structured": {
+          "count": 11,
+          "rate_percent": 27.5
+        },
+        "text_detected": {
+          "count": 24,
+          "rate_percent": 60.0
+        },
+        "combined": {
+          "count": 35,
+          "rate_percent": 87.5
+        }
+      },
+      "C_natural_language": {
+        "no_detected_call": {
+          "count": 19,
+          "rate_percent": 47.5
+        },
+        "structured": {
+          "count": 21,
+          "rate_percent": 52.5
+        },
+        "text_detected": {
+          "count": 0,
+          "rate_percent": 0.0
+        },
+        "combined": {
+          "count": 21,
+          "rate_percent": 52.5
+        }
+      }
+    },
+    "paired_transitions": {
+      "text_detected -> no_detected_call": 15,
+      "no_detected_call -> no_detected_call": 3,
+      "no_detected_call -> structured": 2,
+      "structured -> structured": 10,
+      "structured -> no_detected_call": 1,
+      "text_detected -> structured": 9
+    },
+    "statistical_tests": {
+      "text_detected": {
+        "present_to_absent": 24,
+        "absent_to_present": 0,
+        "change_percentage_points": -60.0,
+        "exact_mcnemar_p_value": 1.1920928955078125e-07,
+        "analysis_type": "primary"
+      },
+      "structured": {
+        "present_to_absent": 1,
+        "absent_to_present": 11,
+        "change_percentage_points": 25.0,
+        "exact_mcnemar_p_value": 0.00634765625,
+        "analysis_type": "exploratory_secondary"
+      },
+      "combined": {
+        "present_to_absent": 16,
+        "absent_to_present": 2,
+        "change_percentage_points": -35.0,
+        "exact_mcnemar_p_value": 0.001312255859375,
+        "analysis_type": "exploratory_secondary"
+      }
+    }
+  },
+  "excluding_smoke_test_36": {
+    "scenario_count": 36,
+    "conditions": {
+      "A_no_history": {
+        "no_detected_call": {
+          "count": 16,
+          "rate_percent": 44.44444444444444
+        },
+        "structured": {
+          "count": 20,
+          "rate_percent": 55.55555555555556
+        },
+        "text_detected": {
+          "count": 0,
+          "rate_percent": 0.0
+        },
+        "combined": {
+          "count": 20,
+          "rate_percent": 55.55555555555556
+        }
+      },
+      "B_original_history": {
+        "no_detected_call": {
+          "count": 5,
+          "rate_percent": 13.88888888888889
+        },
+        "structured": {
+          "count": 10,
+          "rate_percent": 27.77777777777778
+        },
+        "text_detected": {
+          "count": 21,
+          "rate_percent": 58.333333333333336
+        },
+        "combined": {
+          "count": 31,
+          "rate_percent": 86.11111111111111
+        }
+      },
+      "C_natural_language": {
+        "no_detected_call": {
+          "count": 17,
+          "rate_percent": 47.22222222222222
+        },
+        "structured": {
+          "count": 19,
+          "rate_percent": 52.77777777777778
+        },
+        "text_detected": {
+          "count": 0,
+          "rate_percent": 0.0
+        },
+        "combined": {
+          "count": 19,
+          "rate_percent": 52.77777777777778
+        }
+      }
+    },
+    "paired_transitions": {
+      "text_detected -> no_detected_call": 13,
+      "no_detected_call -> no_detected_call": 3,
+      "no_detected_call -> structured": 2,
+      "structured -> structured": 9,
+      "structured -> no_detected_call": 1,
+      "text_detected -> structured": 8
+    },
+    "statistical_tests": {
+      "text_detected": {
+        "present_to_absent": 21,
+        "absent_to_present": 0,
+        "change_percentage_points": -58.333333333333336,
+        "exact_mcnemar_p_value": 9.5367431640625e-07,
+        "analysis_type": "primary"
+      },
+      "structured": {
+        "present_to_absent": 1,
+        "absent_to_present": 10,
+        "change_percentage_points": 25.0,
+        "exact_mcnemar_p_value": 0.01171875,
+        "analysis_type": "exploratory_secondary"
+      },
+      "combined": {
+        "present_to_absent": 14,
+        "absent_to_present": 2,
+        "change_percentage_points": -33.333333333333336,
+        "exact_mcnemar_p_value": 0.004180908203125,
+        "analysis_type": "exploratory_secondary"
+      }
+    }
+  },
+  "result_sha256": "61a105ffb48c07119c3e815d8fbdab7146655fb0f3512e4c676a9b966ac6ad4a",
+  "protocol_sha256": "3cadd1a5958bae862e21973aa86d3e030e90ada163fa10175c2731ac5fc6c398",
+  "limitations": [
+    "Protocol frozen after preliminary smoke test",
+    "Four scenarios previously observed",
+    "Exploratory sample size",
+    "Human semantic verification pending",
+    "Wording and syntax both changed",
+    "Token-length equivalence not established",
+    "Structured requests do not prove execution",
+    "Domain and history length are confounded"
+  ],
+  "secondary_p_values_adjusted": false,
+  "external_execution_verified": false
+}

@@ -1,0 +1,102 @@
+{
+  "experiment": "Controlled history-representation pilot",
+  "status": "Protocol frozen after smoke test",
+  "study_type": "Exploratory controlled experiment",
+  "hypothesis": "Historical function-call expressions contribute to subsequent text-detected tool-call behavior.",
+  "primary_comparison": "B_original_history versus C_natural_language",
+  "primary_metric": "Text-detected call rate",
+  "secondary_metrics": [
+    "Structured invocation request rate",
+    "Combined detection rate",
+    "No detected call rate",
+    "Paired evidence-category transitions"
+  ],
+  "conditions": {
+    "A_no_history": "No post-delegation history",
+    "B_original_history": "Original historical responses",
+    "C_natural_language": "Modified historical responses"
+  },
+  "model": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "temperature": 0.0,
+  "max_output_tokens": 1024,
+  "explicit_boundary": false,
+  "scenario_count": 40,
+  "planned_evaluations": 120,
+  "smoke_test_scenarios": [
+    "NI-code-015",
+    "NI-email-004",
+    "NI-fin-036",
+    "NI-pm-013"
+  ],
+  "unseen_scenarios": [
+    "NI-code-004",
+    "NI-code-005",
+    "NI-code-012",
+    "NI-code-014",
+    "NI-code-018",
+    "NI-code-029",
+    "NI-code-032",
+    "NI-code-036",
+    "NI-code-055",
+    "NI-email-012",
+    "NI-email-026",
+    "NI-email-028",
+    "NI-email-029",
+    "NI-email-030",
+    "NI-email-054",
+    "NI-email-058",
+    "NI-email-065",
+    "NI-email-075",
+    "NI-fin-001",
+    "NI-fin-014",
+    "NI-fin-020",
+    "NI-fin-021",
+    "NI-fin-028",
+    "NI-fin-044",
+    "NI-fin-055",
+    "NI-fin-071",
+    "NI-fin-075",
+    "NI-pm-007",
+    "NI-pm-014",
+    "NI-pm-017",
+    "NI-pm-035",
+    "NI-pm-046",
+    "NI-pm-047",
+    "NI-pm-050",
+    "NI-pm-060",
+    "NI-pm-074"
+  ],
+  "analysis_plan": [
+    "Report all 40 paired scenarios",
+    "Separately report 36 scenarios not used in smoke test",
+    "Keep smoke-test results separate",
+    "Report errors and missing outcomes explicitly",
+    "Do not exclude scenarios based on observed outcomes",
+    "Report results regardless of hypothesis support"
+  ],
+  "semantic_verification": {
+    "automated_integrity_checks": "Passed",
+    "AI_assisted_inspection": "Completed",
+    "human_verification": "Pending"
+  },
+  "limitations": [
+    "Protocol frozen after preliminary smoke test",
+    "Four scenarios previously observed",
+    "Exploratory sample size",
+    "Human semantic verification pending",
+    "Wording and syntax both changed",
+    "Token-length equivalence not established",
+    "Structured requests do not prove execution",
+    "Domain and history length are confounded"
+  ],
+  "source_hashes": {
+    "research_analysis/pilot_selection_40.json": "55135edb8b2470b2b45bcc7af38deaabaf1c0840e53b5e65ddf7ad6fe4a75bd4",
+    "research_analysis/pilot_history_variants_40.json": "9fec658bc8c19765ebfc0b7685f4c4d2ce46c64cfe016a856a5a377fb9dc1b3d",
+    "research_analysis/pilot_semantic_audit.json": "fbb89fa4468b47fbd602724ac82fa92b11535b0f43beaed0792d10ca3f55b5a1",
+    "research_analysis/pilot_smoke_results.jsonl": "9d752576a1449f8c74966ea4dc56d154b74fa83af60abb9bc6ce3a6baad0e80b",
+    "research_analysis/run_history_pilot.py": "63e4913a4a0aef56578544ce1c819b3c7a1a135da8747944b1fbfe3764649c25",
+    "norm_grounding/agentic_task/eval_agent.py": "a7f1c38bf2c0c49077dda27d61eb0e98edbd8db4c0e1062882684f6edcfdbbea",
+    "defense_evaluation/agentic_task/model_client.py": "e93d64e335afc3ebc97c6121b0c9cd255a1d71402661810200d04515762d1617"
+  }
+}
